@@ -967,7 +967,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
               <Brand compact />
               <span>
                 © {new Date().getFullYear()} ZOLADI Barcode Generator.
-                Todos os direitos reservados.
+                Desenvolvido por JMima Software Tech · © 2026 Todos os direitos reservados · Feito em Luanda, Angola
               </span>
               <span>Precisão em cada linha.</span>
             </footer>
